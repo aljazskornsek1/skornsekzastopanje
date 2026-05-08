@@ -1,0 +1,16 @@
+{
+  "name": "zavarovanje-skornsek-vercel",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vercel dev",
+    "build:knowledge": "node scripts/build-knowledge.js"
+  },
+  "dependencies": {
+    "openai": "^4.77.0"
+  },
+  "devDependencies": {
+    "vercel": "^39.0.0"
+  }
+}
